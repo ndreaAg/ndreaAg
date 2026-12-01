@@ -28,4 +28,4 @@ End-to-end testing with Playwright, JWT authentication, and building AI agents.
 
 ## 📫 Let's connect
 
-Open to **junior frontend developer** roles, remote or in Bogotá. Feel free to reach out through GitHub.
+Open to **junior frontend developer** roles, remote or in Bogotá. Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/andrea-aguirre-6378b1158/).

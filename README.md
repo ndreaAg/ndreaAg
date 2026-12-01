@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Andrea 👋 · ¡Hola, soy Andrea!
 
-<!--
-**ndreaAg/ndreaAg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Frontend Developer** · Software Engineering student in Bogotá, Colombia 🇨🇴 · English / Español
 
-Here are some ideas to get you started:
+I build web apps with **React, Next.js and TypeScript**, and I also work on the backend with **Java and Spring Boot**. Before software, I worked in cultural management and teaching, so I care about clear communication and interfaces that are easy to use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Desarrolladora frontend junior y estudiante de Ingeniería de Software. Construyo aplicaciones web con React, Next.js y TypeScript, y backend con Java y Spring Boot.
+
+## 🛠️ Tech stack
+
+- **Frontend:** React · Next.js · TypeScript · JavaScript · HTML · CSS · shadcn/ui · react-hook-form · Zod
+- **Backend & data:** Java · Spring Boot · Supabase (PostgreSQL) · Python
+- **Tools:** Git · GitHub Actions · Docker · Docker Compose
+
+## 🚀 Featured project
+
+### [TaskFlow](https://github.com/ndreaAg/taskflow)
+
+Full-stack task board built with a **Spring Boot 3 (Java 21)** REST API and a **React 18 + TypeScript** frontend.
+
+- Create tasks and move them between *To do*, *In progress* and *Done* with drag-and-drop or the keyboard
+- Filter, search and track progress
+- Runs with Docker Compose · CI with GitHub Actions
+
+## 🌱 Currently learning
+
+End-to-end testing with Playwright, JWT authentication, and building AI agents.
+
+## 📫 Let's connect
+
+Open to **junior frontend developer** roles, remote or in Bogotá. Feel free to reach out through GitHub.

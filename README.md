@@ -2,7 +2,7 @@
 
 **Junior Frontend Developer** · Software Engineering student in Bogotá, Colombia 🇨🇴 · English / Español
 
-I build web apps with **React, Next.js and TypeScript**, and I also work on the backend with **Java and Spring Boot**. Before software, I worked in cultural management and teaching, so I care about clear communication and interfaces that are easy to use.
+I build web apps with **React, Next.js and TypeScript**, and I also work on the backend with **Java and Spring Boot**.
 
 Desarrolladora frontend junior y estudiante de Ingeniería de Software. Construyo aplicaciones web con React, Next.js y TypeScript, y backend con Java y Spring Boot.
 
